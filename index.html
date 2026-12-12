@@ -212,6 +212,7 @@ a{color:inherit}
 .dday{font-size:11.5px;font-weight:700;color:#fff;background:var(--orange);padding:5px 9px;border-radius:999px;white-space:nowrap}
 .tel{text-decoration:none;font-size:13px;font-weight:700;border:1px solid rgba(255,255,255,.32);padding:8px 12px;border-radius:999px;white-space:nowrap}
 .tel:hover{background:rgba(255,255,255,.1)}
+.tel .tel-short{display:none}
 
 /* hero */
 .hero{position:relative;background:var(--ink);color:#fff;overflow:hidden;padding:56px 0 48px}
@@ -370,6 +371,15 @@ footer a{color:#c9d5e6;text-decoration:none;border-bottom:1px solid rgba(201,213
   .map-box{height:100%;min-height:340px}
   section{padding:76px 0}
 }
+/* narrow phones: keep header on one line */
+@media (max-width:430px){
+  .brand span{display:none}
+  .brand b{font-size:16px}
+  .dday{font-size:10.5px;padding:4px 8px}
+  .tel{font-size:12px;padding:7px 10px}
+  .tel .tel-full{display:none}
+  .tel .tel-short{display:inline}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -383,7 +393,7 @@ footer a{color:#c9d5e6;text-decoration:none;border-bottom:1px solid rgba(201,213
       <span>BEBEOM CHEONGGYECHEON</span>
     </a>
     <span class="dday" id="dday">2026.12.18 오픈</span>
-    <a class="tel" href="tel:+821071527280">전화 문의</a>
+    <a class="tel" href="tel:+821071527280"><span class="tel-full">전화 문의</span><span class="tel-short">전화</span></a>
   </div>
 </header>
 
