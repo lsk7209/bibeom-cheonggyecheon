@@ -3,12 +3,12 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://lsk7209.github.io/bibeom-cheonggyecheon/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://lsk7209.github.io/bibeom-cheonggyecheon/og-image.png</image:loc>
-      <image:title>비범 청계천점 2026년 12월 18일 그랜드 오픈</image:title>
+      <image:title>비범 청계천점 2026년 12월 18일 오픈</image:title>
     </image:image>
   </url>
 </urlset>
